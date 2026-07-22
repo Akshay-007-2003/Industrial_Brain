@@ -1,0 +1,43 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1006 >>
+stream
+BT /F1 15 Tf 50 740 Td (ROOT CAUSE ANALYSIS REPORT - T-880) Tj ET
+BT /F1 10 Tf 50 720 Td (STEAM TURBINE T-880 OVERHAUL & RCA REPORT 2023 (DOC-012)) Tj ET
+BT /F1 9 Tf 50 710 Td (--------------------------------------------------------------------------------) Tj ET
+BT /F1 11 Tf 50 690 Td (1. INCIDENT OVERVIEW) Tj ET
+BT /F1 9 Tf 60 672 Td (Asset: Steam Turbine T-880 | Event Date: 2023-11-15) Tj ET
+BT /F1 9 Tf 60 659 Td (Failure Mode: High 1X vibration anomaly and efficiency drop of 12%.) Tj ET
+BT /F1 11 Tf 50 640 Td (2. ROOT CAUSE ANALYSIS FINDINGS) Tj ET
+BT /F1 9 Tf 60 622 Td (1. Solid particle erosion on Stage 3 rotor blades due to boiler carryover.) Tj ET
+BT /F1 9 Tf 60 609 Td (2. Bearing #2 journal clearance expanded to 0.28 mm \(Max limit 0.18 mm\).) Tj ET
+BT /F1 9 Tf 60 596 Td (3. LLR Reference: LLR-2022-031.) Tj ET
+BT /F1 11 Tf 50 577 Td (3. CORRECTIVE ACTIONS TAKEN) Tj ET
+BT /F1 9 Tf 60 559 Td (Replaced Stage 3 blade assembly, re-aligned rotor shaft, updated vibration alert thre) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000244 00000 n 
+0000000312 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1358
+%%EOF

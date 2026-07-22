@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" style="background:#0f172a; font-family:sans-serif;">
+  <rect width="400" height="600" fill="#0f172a" rx="16"/>
+  <rect x="15" y="15" width="370" height="570" fill="#1e293b" stroke="#f59e0b" stroke-width="3" rx="12"/>
+  <rect x="15" y="15" width="370" height="80" fill="#d97706" rx="12"/>
+  <text x="200" y="50" fill="#ffffff" font-size="20" font-weight="bold" text-anchor="middle">INDUSTRIAL BRAIN</text>
+  <text x="200" y="75" fill="#fef3c7" font-size="12" text-anchor="middle">VIBRATION SPECIALIST BADGE</text>
+  <text x="200" y="315" fill="#f8fafc" font-size="22" font-weight="bold" text-anchor="middle">MUKESH PATEL</text>
+  <text x="200" y="340" fill="#f59e0b" font-size="14" font-weight="bold" text-anchor="middle">VIBRATION &amp; PREDICTIVE ENG</text>
+  <rect x="40" y="365" width="320" height="120" fill="#0f172a" stroke="#334155" rx="6"/>
+  <text x="55" y="390" fill="#94a3b8" font-size="12">EMPLOYEE ID: <tspan fill="#f8fafc">EMP-9103</tspan></text>
+  <text x="55" y="415" fill="#94a3b8" font-size="12">CERTIFICATION: <tspan fill="#f59e0b">ISO-18436 CAT III</tspan></text>
+</svg>

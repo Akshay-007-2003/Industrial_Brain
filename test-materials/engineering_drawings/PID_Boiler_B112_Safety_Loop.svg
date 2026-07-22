@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" style="background:#0f172a; font-family:monospace;">
+  <rect width="1000" height="700" fill="#0f172a"/>
+  <rect x="650" y="560" width="320" height="110" fill="#1e293b" stroke="#ef4444" stroke-width="2"/>
+  <text x="660" y="585" fill="#f8fafc" font-size="16" font-weight="bold">BOILER SAFETY LOOP P&amp;ID</text>
+  <text x="660" y="610" fill="#f87171" font-size="12">ASSET: BOILER B-112</text>
+  <text x="660" y="630" fill="#ef4444" font-size="12">DWG NO: DWG-PID-2025-B112 | REV: 2</text>
+  <rect x="150" y="150" width="220" height="380" fill="#1e293b" stroke="#ef4444" stroke-width="4" rx="50"/>
+  <text x="210" y="330" fill="#ef4444" font-size="20" font-weight="bold">BOILER B-112</text>
+</svg>

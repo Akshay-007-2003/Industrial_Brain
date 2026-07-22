@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 700" style="background:#0f172a; font-family:monospace;">
+  <rect width="1000" height="700" fill="#0f172a"/>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1000" height="700" fill="url(#grid)"/>
+  <rect x="650" y="560" width="320" height="110" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <text x="660" y="585" fill="#f8fafc" font-size="16" font-weight="bold">INDUSTRIAL BRAIN — P&amp;ID DRAWING</text>
+  <text x="660" y="610" fill="#94a3b8" font-size="12">SYSTEM: COOLING TOWER LOOP C</text>
+  <text x="660" y="630" fill="#38bdf8" font-size="12">DWG NO: DWG-PID-2025-003C | REV: 4</text>
+  <text x="660" y="650" fill="#cbd5e1" font-size="11">PLANT LOCATION: UNIT 1 | SCALE: N.T.S.</text>
+  <rect x="100" y="100" width="160" height="250" fill="#1e293b" stroke="#38bdf8" stroke-width="3" rx="8"/>
+  <text x="125" y="140" fill="#38bdf8" font-size="16" font-weight="bold">COOLING TOWER</text>
+  <text x="150" y="165" fill="#f8fafc" font-size="14">CT-101</text>
+  <circle cx="180" cy="80" r="25" fill="#334155" stroke="#38bdf8" stroke-width="2"/>
+  <path d="M 180 55 L 180 105 M 155 80 L 205 80" stroke="#0ea5e9" stroke-width="3"/>
+  <path d="M 260 300 L 400 300 L 400 380" fill="none" stroke="#0284c7" stroke-width="4"/>
+  <text x="280" y="290" fill="#38bdf8" font-size="12">8"-CW-SUCTION-001</text>
+  <circle cx="400" cy="420" r="40" fill="#1e293b" stroke="#ef4444" stroke-width="4"/>
+  <path d="M 360 420 L 440 420 M 400 380 L 440 450 L 360 450 Z" fill="#ef4444" opacity="0.3"/>
+  <text x="365" y="425" fill="#ffffff" font-size="14" font-weight="bold">P-2041</text>
+  <text x="330" y="480" fill="#f87171" font-size="12">MAIN PUMP P-2041</text>
+  <rect x="470" y="390" width="60" height="60" fill="#334155" stroke="#f59e0b" stroke-width="2" rx="4"/>
+  <text x="478" y="425" fill="#fef08a" font-size="12" font-weight="bold">MV-4421</text>
+  <path d="M 440 420 L 470 420" stroke="#f59e0b" stroke-width="3" stroke-dasharray="4,4"/>
+  <path d="M 400 460 L 400 550 L 680 550 L 680 350" fill="none" stroke="#0284c7" stroke-width="4"/>
+  <text x="430" y="540" fill="#38bdf8" font-size="12">6"-CW-DISCHARGE-002</text>
+  <polygon points="480,540 500,550 480,560" fill="#eab308"/>
+  <polygon points="520,540 500,550 520,560" fill="#eab308"/>
+  <circle cx="500" cy="530" r="10" fill="#1e293b" stroke="#eab308" stroke-width="2"/>
+  <text x="475" y="580" fill="#fde047" font-size="11">VG-2201 (ISOLATION)</text>
+  <rect x="620" y="180" width="120" height="170" fill="#1e293b" stroke="#10b981" stroke-width="3" rx="40"/>
+  <text x="645" y="250" fill="#10b981" font-size="16" font-weight="bold">HX-305</text>
+  <text x="635" y="270" fill="#f8fafc" font-size="11">HEAT EXCHANGER</text>
+</svg>

@@ -1,0 +1,6 @@
+WorkOrderID,AssetID,Description,Priority,Status,Assignee,FailureMode,DowntimeHours,CostINR,OpenedAt,DueDate,RCA_Summary
+WO-2025-0088,C-1102,Vibration anomaly investigation,critical,in-progress,M. Patel,High Vibration,14.5,85000,2025-01-13T14:30:00Z,2025-01-16,Rotor imbalance confirmed - bearing wear
+WO-2024-0412,C-1102,Annual overhaul & valve replacement,high,completed,R. Sharma,Preventive,48.0,320000,2024-08-10T08:00:00Z,2024-08-15,Routine overhaul completed per manual
+WO-2024-0198,C-1102,Intercooler pressure drop investigation,medium,completed,S. Kumar,Fouling,8.0,24000,2024-04-05T09:00:00Z,2024-04-07,Cooling fin scale buildup cleaned
+WO-2023-0902,C-1102,Lube oil pressure switch trip check,high,completed,A. Singh,Instrument Drift,3.0,12000,2023-11-20T11:15:00Z,2023-11-21,Pressure switch PS-1102 recalibrated
+WO-2022-0754,C-1102,Drive motor coupling alignment,critical,completed,M. Patel,Misalignment,18.0,145000,2022-11-18T10:00:00Z,2022-11-20,Rotor imbalance signature matches LLR-2022-031

@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  --color-emerald-950: #052e16;
+  --color-emerald-900: #14532d;
+  --color-emerald-800: #166534;
+  --color-emerald-700: #15803d;
+  --color-emerald-600: #16a34a;
+  --color-emerald-500: #22c55e;
+  --color-emerald-100: #dcfce7;
+  --color-emerald-50: #f0fdf4;
+
+  --color-sand-50: #fafaf7;
+  --color-sand-100: #f6f3ee;
+  --color-sand-200: #ede8df;
+  --color-sand-300: #ddd5c8;
+
+  --color-charcoal-900: #141414;
+  --color-charcoal-800: #1c1c1c;
+  --color-charcoal-700: #222222;
+  --color-charcoal-600: #2e2e2e;
+  --color-charcoal-500: #3d3d3d;
+  --color-charcoal-400: #525252;
+  --color-charcoal-300: #737373;
+  --color-charcoal-200: #a3a3a3;
+  --color-charcoal-100: #d4d4d4;
+
+  --color-orange-600: #c65d07;
+  --color-orange-500: #ea6c0a;
+  --color-orange-100: #fef3e2;
+
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #f5f4f1;
+    color: #222222;
+    font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+  }
+
+  ::selection {
+    background-color: #14532d22;
+    color: #14532d;
+  }
+
+  :focus-visible {
+    outline: 2px solid #14532d;
+    outline-offset: 2px;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #ddd5c8;
+    border-radius: 3px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #a3a3a3;
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+  }
+
+  .glass-dark {
+    background: rgba(20, 83, 45, 0.08);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(20, 83, 45, 0.12);
+  }
+
+  .card-shadow {
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06), 0 4px 16px rgba(0,0,0,0.04);
+  }
+
+  .card-shadow-hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08), 0 16px 40px rgba(0,0,0,0.06);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}

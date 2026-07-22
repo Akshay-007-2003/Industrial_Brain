@@ -1,0 +1,7 @@
+ItemNo,Regulation,RequirementDescription,TargetAsset,Status,RiskLevel,LastAuditedDate,DueDate,EvidenceID,Inspector
+COMP-001,Factory Act 1948 - Sec 37,Pressure vessel annual inspection,Boiler B-112,at-risk,high,2025-01-14,2025-01-23,CERT-2024-B112,R. Sharma
+COMP-002,OISD-STD-116 - Cl 7.4,Emergency shutdown test every 6 months,Compressor C-1102,compliant,medium,2025-01-10,2025-07-10,TEST-2024-C1102,M. Patel
+COMP-003,PESO Storage Certificate,Petroleum storage tank annual renewal,Storage Tank T-401,overdue,critical,2024-12-31,2025-01-01,CERT-2024-T401,R. Sharma
+COMP-004,Environmental NOC Norms,Quarterly stack emission monitoring,Boiler B-112,compliant,low,2025-01-05,2025-04-05,ENV-2025-001,S. Kumar
+COMP-005,Factory Act - Sec 21,Guarding of machinery annual audit,All rotating equipment,compliant,low,2024-12-15,2025-12-15,AUD-2024-001,A. Singh
+COMP-006,OISD-STD-149 - Cl 5,Fire detection system annual test,"Plant Area A, B, C",at-risk,medium,2025-01-02,2025-01-25,AUD-FIRE-2025,R. Sharma

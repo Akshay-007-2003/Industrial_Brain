@@ -1,0 +1,102 @@
+{
+  "test_suite": "Industrial Brain Comprehensive Test Materials",
+  "version": "1.0.0",
+  "created_at": "2025-01-15T00:00:00Z",
+  "categories": {
+    "engineering_drawings": [
+      {
+        "file": "PID_Cooling_Tower_Loop_C.svg",
+        "type": "SVG",
+        "description": "Vector P&ID diagram of Cooling Tower Loop C & Pump P-2041"
+      },
+      {
+        "file": "PID_Cooling_Tower_Loop_C.png",
+        "type": "PNG",
+        "description": "Raster render of P&ID drawing"
+      },
+      {
+        "file": "PID_Boiler_B112_Safety_Loop.svg",
+        "type": "SVG",
+        "description": "P&ID diagram of Boiler B-112 safety relief loop"
+      }
+    ],
+    "ocr_test_samples": [
+      {
+        "file": "OCR_Test_Valve_Isolation_Procedure.png",
+        "type": "PNG",
+        "description": "Scanned SOP document with headers, table, and stamp for OCR testing"
+      },
+      {
+        "file": "OCR_Test_Equipment_Nameplate_P2041.png",
+        "type": "PNG",
+        "description": "Metallic asset nameplate image with specs & QR code"
+      },
+      {
+        "file": "OCR_Test_Handwritten_Inspection_Log.png",
+        "type": "PNG",
+        "description": "Field inspection sheet with printed & handwritten notes"
+      }
+    ],
+    "photo_ids_and_certificates": [
+      {
+        "file": "PhotoID_Inspector_R_Sharma.png",
+        "type": "PNG",
+        "description": "Security & PESO Level 2 Inspector Badge for R. Sharma"
+      },
+      {
+        "file": "PhotoID_Inspector_R_Sharma.svg",
+        "type": "SVG",
+        "description": "Vector version of Inspector R. Sharma badge"
+      },
+      {
+        "file": "PhotoID_Inspector_M_Patel.png",
+        "type": "PNG",
+        "description": "ISO-18436 Vibration Specialist Badge for M. Patel"
+      },
+      {
+        "file": "PESO_Certificate_Storage_Tanks.pdf",
+        "type": "PDF",
+        "description": "Statutory PESO Storage Tank Compliance Certificate"
+      }
+    ],
+    "manuals_and_reports": [
+      {
+        "file": "Pump_P2041_Maintenance_Manual.pdf",
+        "type": "PDF",
+        "description": "OEM Operating & Maintenance Manual for Pump P-2041"
+      },
+      {
+        "file": "Pump_P2041_Maintenance_Manual.md",
+        "type": "MD",
+        "description": "Markdown version of Pump P-2041 manual"
+      },
+      {
+        "file": "Boiler_Safety_Inspection_Report_Q4_2024.pdf",
+        "type": "PDF",
+        "description": "Factory Act Section 37 Boiler Inspection Report"
+      },
+      {
+        "file": "OISD_STD_116_Operating_Procedures.pdf",
+        "type": "PDF",
+        "description": "OISD Statutory Fire Safety & ESD Valve Standard"
+      }
+    ],
+    "datasets": [
+      {
+        "file": "Compressor_C1102_Work_Order_History.csv",
+        "type": "CSV",
+        "description": "Historical work orders for Compressor C-1102"
+      },
+      {
+        "file": "Factory_Act_Compliance_Checklist_2024.csv",
+        "type": "CSV",
+        "description": "Regulatory compliance audit records"
+      },
+      {
+        "file": "Motor_MV4421_Vibration_Trend.json",
+        "type": "JSON",
+        "description": "High-frequency tri-axial vibration sensor dataset"
+      }
+    ]
+  }
+}

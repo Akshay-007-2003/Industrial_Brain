@@ -1,0 +1,40 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 796 >>
+stream
+BT /F1 15 Tf 50 740 Td (OIL INDUSTRY SAFETY DIRECTORATE) Tj ET
+BT /F1 10 Tf 50 720 Td (OISD-STD-116 OPERATING PROCEDURES & COMPLIANCE (DOC-006)) Tj ET
+BT /F1 9 Tf 50 710 Td (--------------------------------------------------------------------------------) Tj ET
+BT /F1 11 Tf 50 690 Td (1. REGULATORY FRAMEWORK) Tj ET
+BT /F1 9 Tf 60 672 Td (OISD-STD-116: Fire Protection Facilities for Petroleum Refineries and Oil Processing ) Tj ET
+BT /F1 11 Tf 50 653 Td (2. MANDATORY ESD TESTING CLAUSE 7.4) Tj ET
+BT /F1 9 Tf 60 635 Td (Emergency Shutdown \(ESD\) valves ESD-201, ESD-202, ESD-203 must undergo full stroke ) Tj ET
+BT /F1 11 Tf 50 616 Td (3. FIRE DETECTION & ALARM SYSTEMS) Tj ET
+BT /F1 9 Tf 60 598 Td (Annual heat and flame detector loop testing mandatory across Plant Areas A, B, and C.) Tj ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000244 00000 n 
+0000000312 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1148
+%%EOF
